@@ -1,0 +1,32 @@
+.leader{
+  padding:100px 8%;
+  background:linear-gradient(to right,#1b5e20,#43a047);
+  text-align:center;
+  color:white;
+}
+
+.leader-content h2{
+  font-size:52px;
+  margin-bottom:30px;
+}
+
+.leader-content p{
+  font-size:24px;
+  line-height:1.8;
+  margin-bottom:25px;
+}
+
+.leader-content h3{
+  color:#ffe082;
+}
+
+@media(max-width:768px){
+
+  .leader-content h2{
+    font-size:36px;
+  }
+
+  .leader-content p{
+    font-size:18px;
+  }
+}

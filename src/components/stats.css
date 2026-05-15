@@ -1,0 +1,21 @@
+.stats{
+  padding:90px 8%;
+  background:linear-gradient(to right,#2e7d32,#43a047);
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+  text-align:center;
+}
+
+.stat-box{
+  color:white;
+}
+
+.stat-box h1{
+  font-size:55px;
+  margin-bottom:10px;
+}
+
+.stat-box p{
+  font-size:20px;
+}
